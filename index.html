@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wraxall: vintage clothing</title>
+<meta name="description" content="Vintage and secondhand clothing in stock now at Wraxall.">
+<meta property="og:title" content="Wraxall: vintage clothing">
+<meta property="og:description" content="See what's in stock now.">
+<link rel="preload" href="fonts/zilla-slab-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a href="./" id="home"><img src="logo.svg" alt="Wraxall"></a></header>
+<main>
+  <div class="tools">
+    <input type="search" id="q" placeholder="Search" aria-label="Search stock" autocomplete="off">
+    <div class="types" id="types" role="group" aria-label="Type"></div>
+    <div class="row">
+      <div class="pop"><button id="sizeBtn" aria-expanded="false" aria-controls="sizes">Size</button><div id="sizes" hidden></div></div>
+      <select id="brand" aria-label="Brand"></select>
+      <select id="price" aria-label="Price"><option value="">Any price</option><option value="0-30">Under $30</option><option value="30-50">$30 to $50</option><option value="50-100">$50 to $100</option><option value="100-9999">$100 and over</option></select>
+      <select id="sort" aria-label="Sort"><option value="new">Newest</option><option value="lo">Price, low to high</option><option value="hi">Price, high to low</option></select>
+      <p id="count" role="status"></p>
+      <button id="clear" hidden>Clear</button>
+    </div>
+  </div>
+  <ul id="grid"></ul>
+  <p id="none" hidden>Nothing matches that. Try fewer filters.</p>
+</main>
+<footer><i></i><i></i><i></i><i></i></footer>
+<dialog id="item" aria-labelledby="it"></dialog>
+<script src="stock.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
