@@ -3,7 +3,7 @@
 // Shown on every piece if you fill it in, e.g. 'mailto:hello@example.com' or 'https://instagram.com/yourname'
 const CONTACT = '';
 // Reference numbers to keep off the site even if they're in stock.js
-const HIDE = ['W0002', 'W0006', 'W0019', 'W0029', 'W0044', 'W0067'];   // sold or pending on 30 Dec 2026
+const HIDE = [];
 
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
